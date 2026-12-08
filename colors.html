@@ -25,23 +25,31 @@
   </div></div></header>
   <main id="content" class="container" tabindex="-1">
     <p class="notice storage-warning" data-storage-warning role="status" hidden></p>
-    <!-- BEGIN PAGE CONTENT: feature/colors. Replace this section with the participant's work. -->
-    <section class="section scaffold-section">
-      <div class="section-heading"><span class="eyebrow">02 / BRAND GUIDELINES</span><span class="eyebrow">SCAFFOLD / V.01</span></div>
-      <div class="scaffold-grid">
-        <div><h1>COLOR SYSTEM.</h1><p class="scaffold-description">Здесь появятся три фирменные палитры, примеры сочетаний и выбор цветового оформления.</p><p class="scaffold-note technical">ЗАГОТОВКА · feature/colors</p></div>
-        <img class="scaffold-record" src="assets/icons/record.svg" alt="" width="400" height="400">
-      </div>
-      <div class="brand-preview" data-brand-preview>
-        <p class="technical">DEMO / ОБЩЕЕ СОСТОЯНИЕ</p>
-        <p class="preview-name" data-draft-name>OFF AIR</p>
-        <p data-draft-slogan>Sound without boundaries.</p>
-        <p class="technical scaffold-meta"><span data-draft-palette>Neutral Signal</span> / <span data-draft-font>Manrope</span></p>
-      </div>
-      <p class="scaffold-note technical">Настройки хранятся в этом браузере и не передаются по ссылке.</p>
-      <a class="button" href="typography.html">Следующий раздел: Шрифт <span aria-hidden="true">↗</span></a>
+    <section class="color-hero">
+      <div class="color-strip technical"><span>02 / CHROMATIC SYSTEM</span><span>LIVE EDITORIAL / 2026</span></div>
+      <div class="color-hero-grid"><h1>Color System.</h1><p>Три режима эфира. Один визуальный язык. Цвет помогает OFF AIR звучать по-разному, сохраняя свой характер.</p><div class="color-hero-art"><img src="assets/icons/record.svg" alt="" width="400" height="400"></div></div>
     </section>
-    <!-- END PAGE CONTENT -->
+    <section class="color-editor" aria-labelledby="palette-heading">
+      <div class="section-heading"><span class="eyebrow">02.1 / PALETTE SELECTOR</span><span class="eyebrow">LIVE / SIGNAL / COLOR</span></div>
+      <div class="color-intro"><h2 id="palette-heading">Выбери частоту.</h2><p>Переключай палитры и наблюдай, как меняется фирменный постер. Выбор сохраняется для следующих разделов.</p></div>
+      <div class="color-workbench">
+        <fieldset class="palette-list"><legend class="technical">ТРИ РЕЖИМА / 03</legend><div id="palette-options"></div></fieldset>
+        <div class="color-preview" data-brand-preview>
+          <div class="color-strip technical"><span>LIVE / PREVIEW</span><span>02.1</span></div>
+          <div class="color-preview-grid">
+            <div class="color-poster" aria-label="Предпросмотр постера"><div class="poster-top technical"><span>INDEPENDENT SOUND</span><span>LIVE<br>BROADCAST</span></div><div class="color-poster-disc" aria-hidden="true"></div><div class="poster-copy"><p class="color-poster-name" data-draft-name>OFF AIR</p><p class="color-poster-slogan" data-draft-slogan>Sound without boundaries.</p></div><div class="poster-bottom technical">001 — 026 / OFF AIR</div></div>
+            <div class="color-preview-info"><p class="technical">ACTIVE PALETTE / <span id="palette-number">01</span></p><h3 data-draft-palette>Neutral Signal</h3><p id="palette-description"></p><div class="color-button-demo"><span class="technical">ПРИМЕР АКЦЕНТА</span><span class="color-sample-button">ON AIR <span aria-hidden="true">↗</span></span><span class="technical">Образец кнопки</span></div><dl class="color-data"><div><dt>Фон</dt><dd id="current-bg"></dd></div><div><dt>Текст</dt><dd id="current-text"></dd></div><div><dt>Акцент</dt><dd id="current-accent"></dd></div></dl><p class="technical" id="color-status" role="status">Демонстрационная палитра.</p><button type="button" class="color-reset" id="reset-palette">Вернуть основную палитру ↺</button></div>
+          </div>
+        </div>
+      </div>
+      <p class="color-storage-note technical">Настройки хранятся только в этом браузере и не передаются по ссылке.</p>
+    </section>
+    <section class="color-rules section" aria-labelledby="color-rules-heading">
+      <div class="section-heading"><span class="eyebrow">02.2 / COLOR IN USE</span><span class="eyebrow">GUIDELINES / 60–30–10</span></div>
+      <div class="color-intro"><h2 id="color-rules-heading">Цвет в системе.</h2><p>Акцент направляет внимание. Фон даёт композиции пространство, а контрастный текст отвечает за читаемость.</p></div>
+      <div class="color-rules-grid" data-brand-preview><div><h3>60 / 30 / 10</h3><p>Ориентир для распределения цветов в макете, а не жёсткое правило.</p><div class="color-ratio" aria-label="60 процентов фон, 30 процентов текст, 10 процентов акцент"><div>60%</div><div>30%</div><div>10%</div></div><p class="technical">ФОН / ТЕКСТ / АКЦЕНТ</p></div><div class="color-principles"><h3>Принципы</h3><ul><li>Одна активная палитра на макет.</li><li>Контрастный текст на фоне.</li><li>Акцент — для главного действия или графики.</li><li>Палитра не заменяет смысловые подписи.</li></ul></div><div><h3>Комбинации</h3><div class="color-tiles" aria-hidden="true"><div class="tile-one">Aa</div><div class="tile-two">Aa</div><div class="tile-three"><span></span></div></div><p class="technical">ФОН / ИНВЕРСИЯ / АКЦЕНТ</p></div></div>
+    </section>
+    <a class="color-next" href="typography.html"><div><span class="technical">NEXT / 03</span><h2>Typography.</h2></div><span aria-hidden="true">↗</span></a>
   </main>
   <footer class="site-footer"><div class="container">
     <div class="footer-line technical"><span>OFF AIR / BRAND GUIDELINES</span><span>INDEPENDENT SOUND PLATFORM</span></div>
