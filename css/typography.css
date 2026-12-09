@@ -1,1 +1,57 @@
-/* feature/typography: replace these temporary styles when implementing the page. */
+/* Page 03 — isolated typography styles. */
+.type-hero{padding-block:26px 52px}
+.type-strip{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid currentColor;padding-bottom:12px}
+.type-hero-grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr) minmax(0,.65fr);align-items:center;gap:24px;padding-top:30px}
+.type-hero-grid h1{font-size:clamp(48px,7vw,104px)}
+.type-hero-grid>p{border-left:var(--border);padding-left:20px;max-width:38ch}
+.type-hero-art{overflow:hidden;align-self:stretch;display:flex;align-items:center;justify-content:center;max-height:180px}
+.type-hero-art img{width:100%;height:auto;max-width:230px}
+.type-intro{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:start;margin-bottom:32px}
+.type-intro p{max-width:52ch}
+.type-specimen-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--grid-gap)}
+.type-specimen{min-width:0;border:var(--border);padding:clamp(18px,2.4vw,36px)}
+.specimen-main{background:var(--color-background)}
+.specimen-mono{background:var(--color-text);color:var(--color-background);font-family:var(--font-mono)}
+.type-specimen h3{margin:22px 0 12px;font-size:clamp(28px,4vw,60px)}
+.specimen-mono h3{font-weight:600;letter-spacing:-.06em;font-size:clamp(24px,3vw,46px)}
+.type-specimen>p{font-size:16px;max-width:48ch}
+.type-glyph{font-size:clamp(70px,10vw,148px);font-weight:700;line-height:1.1;letter-spacing:-.06em;margin-block:24px;border-bottom:1px solid currentColor;padding-bottom:16px;overflow-wrap:anywhere}
+.specimen-mono .type-glyph{font-weight:400}
+.type-alphabet{font-size:clamp(13px,1.25vw,17px);line-height:1.6;overflow-wrap:anywhere;letter-spacing:.015em}
+.type-weights{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;border-top:1px solid currentColor;padding-top:16px;margin-top:24px}
+.type-weights span{display:grid;gap:4px;text-align:center;font-size:32px;line-height:1}
+.type-weights small{font:400 12px var(--font-mono)}
+.type-workbench{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--grid-gap);align-items:start}
+.type-controls,.type-preview{border:var(--border);padding:clamp(18px,2.5vw,36px);min-width:0;display:grid;gap:24px}
+.type-controls textarea{resize:vertical;min-height:100px}
+.type-selects{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.type-controls label[for="type-size"]{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#type-size-value{color:var(--color-accent);font-weight:700}
+.type-tuner input{width:100%;margin:12px 0 0;accent-color:var(--color-accent);cursor:pointer;min-height:32px}
+.type-ticks{height:20px;margin:0 7px;background:repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 5%),repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 25px);background-size:100% 8px,100% 20px;background-repeat:no-repeat;border-top:1px solid currentColor}
+.type-scale{display:flex;justify-content:space-between}
+#type-status{border-top:var(--border);padding-top:12px}
+.type-note{font-size:13px}
+.type-preview{background:var(--preview-bg);color:var(--preview-text);border-color:currentColor;font-family:var(--preview-font)}
+.type-preview-stage{display:flex;flex-direction:column;position:relative;min-height:270px;isolation:isolate;overflow:hidden;padding:clamp(12px,2vw,24px) 0}
+.type-preview-disc{width:clamp(120px,16vw,240px);aspect-ratio:1;border-radius:50%;background:var(--preview-accent);align-self:flex-end;position:relative;flex:none;margin-bottom:16px;background-image:repeating-radial-gradient(circle,transparent 0 7px,#00000022 8px 9px)}
+.type-preview-disc::after{content:'';position:absolute;inset:38%;background:var(--preview-bg);border-radius:50%}
+.type-sample{font-family:var(--preview-font);font-weight:var(--preview-weight);font-size:var(--preview-size);line-height:1.12;letter-spacing:-.04em;overflow-wrap:anywhere;white-space:pre-wrap}
+.type-preview-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid currentColor;padding-top:12px}
+.type-preview-brand{border-top:1px solid currentColor;padding-top:18px;display:grid;gap:10px}
+.type-brand-name{font-family:var(--preview-font);font-weight:var(--preview-weight);font-size:var(--preview-size);line-height:1.1;letter-spacing:-.04em}
+.type-brand-slogan{font-family:var(--preview-font);font-weight:var(--preview-weight);font-size:clamp(14px,calc(var(--preview-size) * .55),42px)}
+.type-hierarchy-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--grid-gap)}
+.type-hierarchy-list{border-top:var(--border)}
+.type-hierarchy-list>div{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:center;gap:12px;border-bottom:var(--border);padding:18px 0}
+.type-h1-sample,.type-h2-sample,.type-h3-sample{font-weight:800;letter-spacing:-.055em;line-height:1.05}
+.type-h1-sample{font-size:clamp(36px,6vw,88px)}.type-h2-sample{font-size:clamp(26px,4vw,56px)}.type-h3-sample{font-size:clamp(22px,2.5vw,32px)}
+.type-editorial{background:#3046FF;color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:clamp(20px,3vw,40px);min-width:0}
+.type-editorial>p{font-size:clamp(36px,5vw,72px);line-height:.98;font-weight:800;letter-spacing:-.06em}
+.type-editorial-bottom{border-top:1px solid currentColor;padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.type-editorial-bottom img{width:64px;filter:grayscale(1) brightness(0) invert(1)}
+.type-next{border-top:var(--border);display:flex;justify-content:space-between;align-items:center;gap:24px;text-decoration:none;padding-block:28px 72px;margin-top:var(--section-gap)}
+.type-next h2{margin-top:8px;font-size:clamp(38px,6vw,80px)}.type-next>span{font-size:clamp(36px,6vw,80px);color:var(--color-accent)}.type-next:hover h2{color:var(--color-accent)}
+@media(max-width:1050px){.type-hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,.75fr)}.type-hero-art{display:none}.type-hero-grid h1{font-size:clamp(48px,7.5vw,86px)}}
+@media(max-width:760px){.type-hero-grid,.type-intro,.type-specimen-grid,.type-workbench,.type-hierarchy-grid{grid-template-columns:minmax(0,1fr)}.type-hero-grid>p{border-left:0;padding-left:0}.type-hero{padding-bottom:36px}.type-intro{gap:14px}.type-hierarchy-list>div{grid-template-columns:minmax(0,1fr);gap:6px}.type-next{padding-bottom:48px}}
+@media(max-width:400px){.type-selects{grid-template-columns:1fr}.type-weights span{font-size:24px}.type-hero-grid h1{font-size:clamp(40px,11vw,48px)}}

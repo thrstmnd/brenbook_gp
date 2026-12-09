@@ -25,23 +25,34 @@
   </div></div></header>
   <main id="content" class="container" tabindex="-1">
     <p class="notice storage-warning" data-storage-warning role="status" hidden></p>
-    <!-- BEGIN PAGE CONTENT: feature/typography. Replace this section with the participant's work. -->
-    <section class="section scaffold-section">
-      <div class="section-heading"><span class="eyebrow">03 / BRAND GUIDELINES</span><span class="eyebrow">SCAFFOLD / V.01</span></div>
-      <div class="scaffold-grid">
-        <div><h1>TYPOGRAPHY.</h1><p class="scaffold-description">Здесь появятся образцы двух шрифтов и интерактивный типографический редактор.</p><p class="scaffold-note technical">ЗАГОТОВКА · feature/typography</p></div>
-        <img class="scaffold-record" src="assets/icons/record.svg" alt="" width="400" height="400">
-      </div>
-      <div class="brand-preview" data-brand-preview>
-        <p class="technical">DEMO / ОБЩЕЕ СОСТОЯНИЕ</p>
-        <p class="preview-name" data-draft-name>OFF AIR</p>
-        <p data-draft-slogan>Sound without boundaries.</p>
-        <p class="technical scaffold-meta"><span data-draft-palette>Neutral Signal</span> / <span data-draft-font>Manrope</span></p>
-      </div>
-      <p class="scaffold-note technical">Настройки хранятся в этом браузере и не передаются по ссылке.</p>
-      <a class="button" href="applications.html">Следующий раздел: Макеты <span aria-hidden="true">↗</span></a>
+    <section class="type-hero">
+      <div class="type-strip technical"><span>03 / TYPE SYSTEM</span><span>LIVE EDITORIAL / 2026</span></div>
+      <div class="type-hero-grid"><h1>Typography.</h1><p>У каждого звука свой голос. Типографика OFF AIR соединяет выразительность музыкальной культуры и точность эфирной графики.</p><div class="type-hero-art"><img src="assets/icons/record.svg" alt="" width="400" height="400"></div></div>
     </section>
-    <!-- END PAGE CONTENT -->
+    <section class="type-specimens" aria-labelledby="specimen-heading">
+      <div class="section-heading"><span class="eyebrow">03.1 / TYPEFACES</span><span class="eyebrow">LATIN / CYRILLIC</span></div>
+      <div class="type-intro"><h2 id="specimen-heading">Два голоса.</h2><p>Гротеск для больших высказываний. Моноширинный шрифт для ритма, номеров и технических деталей.</p></div>
+      <div class="type-specimen-grid">
+        <article class="type-specimen specimen-main"><div class="type-strip technical"><span>01 / PRIMARY</span><span>GROTESK</span></div><h3>Manrope</h3><p>Основной шрифт для заголовков, текста и выразительной айдентики.</p><div class="type-glyph" aria-hidden="true">AaБб</div><div class="type-alphabet"><p>ABCDEFGHIJKLMNOPQRSTUVWXYZ</p><p>АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ</p><p>abcdefghijklmnopqrstuvwxyz</p><p>абвгдеёжзийклмнопрстуфхцчшщъыьэюя</p><p>0123456789 / !? — ( )</p></div><div class="type-weights"><span style="font-weight:400">Aa<small>400</small></span><span style="font-weight:500">Aa<small>500</small></span><span style="font-weight:600">Aa<small>600</small></span><span style="font-weight:700">Aa<small>700</small></span><span style="font-weight:800">Aa<small>800</small></span></div></article>
+        <article class="type-specimen specimen-mono"><div class="type-strip technical"><span>02 / SECONDARY</span><span>MONOSPACE</span></div><h3>IBM Plex Mono</h3><p>Дополнительный шрифт для подписей, маркировки и технических сообщений.</p><div class="type-glyph" aria-hidden="true">AaБб</div><div class="type-alphabet"><p>ABCDEFGHIJKLMNOPQRSTUVWXYZ</p><p>АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ</p><p>abcdefghijklmnopqrstuvwxyz</p><p>абвгдеёжзийклмнопрстуфхцчшщъыьэюя</p><p>0123456789 / !? — ( )</p></div><div class="type-weights"><span style="font-weight:400">Aa<small>400</small></span><span style="font-weight:500">Aa<small>500</small></span><span style="font-weight:600">Aa<small>600</small></span><span style="font-weight:700">Aa<small>700</small></span></div></article>
+      </div>
+    </section>
+    <section class="type-editor section" aria-labelledby="type-editor-heading">
+      <div class="section-heading"><span class="eyebrow">03.2 / LIVE TYPE TESTER</span><span class="eyebrow">TUNE YOUR TYPE</span></div>
+      <div class="type-intro"><h2 id="type-editor-heading">Настрой голос.</h2><p>Введи пробный текст, выбери шрифт и настрой его размер и насыщенность. Эти параметры применятся и к итоговым макетам.</p></div>
+      <div class="type-workbench">
+        <div class="type-controls"><div class="type-strip technical"><span>CONTROL / 03</span><span>INPUT</span></div>
+          <div class="field"><label for="type-text">01 / Пробный текст</label><textarea id="type-text" rows="3" maxlength="240">Broadcasting beyond genres.</textarea><span class="technical"><span id="type-count">27</span> / 240 символов</span></div>
+          <div class="type-selects"><div class="field"><label for="type-font">02 / Шрифт</label><select id="type-font"></select></div><div class="field"><label for="type-weight">03 / Насыщенность</label><select id="type-weight"></select></div></div>
+          <div class="field"><label for="type-size">04 / Размер <output id="type-size-value" for="type-size">36 px</output></label><div class="type-tuner"><input id="type-size" type="range" min="16" max="96" step="1" value="36"><div class="type-ticks" aria-hidden="true"></div><div class="type-scale technical" aria-hidden="true"><span>16</span><span>36</span><span>56</span><span>76</span><span>96</span></div></div></div>
+          <p id="type-status" class="technical" role="status">Настройки готовы к изменению.</p><button class="button button--outline" id="type-reset" type="button">Вернуть типографику <span aria-hidden="true">↺</span></button>
+          <p class="type-note">Настройки сохраняются только в этом браузере. Пробный текст используется здесь, а выбранный шрифт, размер и насыщенность — в макетах.</p>
+        </div>
+        <div class="type-preview" data-brand-preview><div class="type-strip technical"><span>LIVE / PREVIEW</span><span>03.2</span></div><div class="type-preview-stage"><div class="type-preview-disc" aria-hidden="true"></div><p id="type-sample" class="type-sample">Broadcasting beyond genres.</p></div><div class="type-preview-meta technical"><span id="type-preview-font">Manrope / 700</span><span id="type-preview-size">36 PX</span></div><div class="type-preview-brand"><p class="technical">BRAND IN TYPE / <span data-draft-palette>Neutral Signal</span></p><p class="type-brand-name" data-draft-name>OFF AIR</p><p class="type-brand-slogan" data-draft-slogan>Sound without boundaries.</p></div></div>
+      </div>
+    </section>
+    <section class="type-hierarchy" aria-labelledby="hierarchy-heading"><div class="section-heading"><span class="eyebrow">03.3 / TYPE IN USE</span><span class="eyebrow">HIERARCHY / RHYTHM</span></div><div class="type-intro"><h2 id="hierarchy-heading">Иерархия звука.</h2><p>Контраст размеров и начертаний помогает различать заголовки, основной текст и техническую информацию.</p></div><div class="type-hierarchy-grid"><div class="type-hierarchy-list"><div><span class="technical">H1 / 112 · 800</span><p class="type-h1-sample">Headline.</p></div><div><span class="technical">H2 / 56 · 800</span><p class="type-h2-sample">Section title.</p></div><div><span class="technical">H3 / 32 · 800</span><p class="type-h3-sample">Подзаголовок.</p></div><div><span class="technical">BODY / 18 · 400</span><p>Основной текст бренда.</p></div><div><span class="technical">MONO / 12 · 400</span><p class="technical">LIVE / SIGNAL / 001 — 026</p></div></div><div class="type-editorial"><span class="technical">TYPE IN CONTEXT / 001</span><p>Sound<br>without<br>boundaries.</p><div class="type-editorial-bottom"><span class="technical">INDEPENDENT<br>SOUND PLATFORM</span><img src="assets/icons/record.svg" alt="" width="100" height="100"></div></div></div></section>
+    <a class="type-next" href="applications.html"><div><span class="technical">NEXT / 04</span><h2>On Air.</h2></div><span aria-hidden="true">↗</span></a>
   </main>
   <footer class="site-footer"><div class="container">
     <div class="footer-line technical"><span>OFF AIR / BRAND GUIDELINES</span><span>INDEPENDENT SOUND PLATFORM</span></div>
